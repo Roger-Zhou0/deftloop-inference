@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="382" viewBox="0 0 960 382" role="img"><title>Completed requests over time</title><desc>At 0.5 requests per second, DeftLoop finishes all requests in 68.88 seconds and vLLM in 111.58 seconds. The gap shrinks at lower load.</desc><rect width="960" height="382" fill="#f8fafc" rx="16"/>
+<text x="30" y="39" font-family="Arial, DejaVu Sans, sans-serif" font-size="24" font-weight="700" fill="#152f43" text-anchor="start">Time to complete 32 long prompts</text>
+<rect x="563" y="29" width="20.00" height="4" fill="#047a70"/>
+<text x="592" y="37" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#047a70" text-anchor="start">DeftLoop · 6 slots</text>
+<rect x="760" y="29" width="20.00" height="4" fill="#b6532d"/>
+<text x="789" y="37" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#b6532d" text-anchor="start">vLLM · 3 slots</text>
+<text x="66" y="89" font-family="Arial, DejaVu Sans, sans-serif" font-size="18" font-weight="700" fill="#152f43" text-anchor="start">0.3 requests/s</text>
+<text x="441" y="89" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="#047a70" text-anchor="end">+13% throughput</text>
+<rect x="66" y="304" width="375.00" height="1" fill="#dae3e9"/>
+<text x="55" y="309" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#485f73" text-anchor="end">0</text>
+<rect x="66" y="256" width="375.00" height="1" fill="#dae3e9"/>
+<text x="55" y="261" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#485f73" text-anchor="end">8</text>
+<rect x="66" y="208" width="375.00" height="1" fill="#dae3e9"/>
+<text x="55" y="213" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#485f73" text-anchor="end">16</text>
+<rect x="66" y="160" width="375.00" height="1" fill="#dae3e9"/>
+<text x="55" y="165" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#485f73" text-anchor="end">24</text>
+<rect x="66" y="112" width="375.00" height="1" fill="#dae3e9"/>
+<text x="55" y="117" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#485f73" text-anchor="end">32</text>
+<text x="66.0" y="330" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#485f73" text-anchor="middle">0</text>
+<text x="159.75" y="330" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#485f73" text-anchor="middle">30</text>
+<text x="253.5" y="330" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#485f73" text-anchor="middle">60</text>
+<text x="347.25" y="330" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#485f73" text-anchor="middle">90</text>
+<text x="441.0" y="330" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#485f73" text-anchor="middle">120</text>
+<path d="M66 304 H81.87 V298 H126.32 V292 H129.68 V286 H132.74 V280 H153.01 V274 H156.35 V268 H159.57 V262 H182.69 V256 H185.78 V250 H189.44 V244 H216.13 V238 H221.42 V232 H224.60 V226 H242.54 V220 H246.61 V214 H257.48 V208 H259.59 V202 H293.61 V196 H302.87 V190 H306.55 V184 H329.86 V178 H338.54 V172 H342.11 V166 H362.60 V160 H369.60 V154 H372.64 V148 H391.67 V142 H399.01 V136 H404.45 V130 H426.42 V124 H430.73 V118 H431.53 V112" fill="none" stroke="#b6532d" stroke-width="3" stroke-linejoin="round"/><circle cx="431.53125" cy="112" r="4" fill="#b6532d"/>
+<path d="M66 304 H80.15 V298 H116.32 V292 H116.44 V286 H116.48 V280 H141.04 V274 H141.09 V268 H144.36 V262 H147.77 V256 H150.58 V250 H166.63 V244 H183.87 V238 H183.91 V232 H207.55 V226 H207.58 V220 H229.63 V214 H250.87 V208 H254.12 V202 H300.64 V196 H307.21 V190 H310.05 V184 H313.33 V178 H313.40 V172 H313.46 V166 H326.04 V160 H328.09 V154 H328.13 V148 H335.71 V142 H343.70 V136 H365.87 V130 H380.26 V124 H389.62 V118 H389.65 V112" fill="none" stroke="#047a70" stroke-width="3" stroke-linejoin="round"/><circle cx="389.653125" cy="112" r="4" fill="#047a70"/>
+<text x="536" y="89" font-family="Arial, DejaVu Sans, sans-serif" font-size="18" font-weight="700" fill="#152f43" text-anchor="start">0.5 requests/s</text>
+<text x="911" y="89" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="#047a70" text-anchor="end">+62% throughput</text>
+<rect x="536" y="304" width="375.00" height="1" fill="#dae3e9"/>
+<text x="525" y="309" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#485f73" text-anchor="end">0</text>
+<rect x="536" y="256" width="375.00" height="1" fill="#dae3e9"/>
+<text x="525" y="261" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#485f73" text-anchor="end">8</text>
+<rect x="536" y="208" width="375.00" height="1" fill="#dae3e9"/>
+<text x="525" y="213" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#485f73" text-anchor="end">16</text>
+<rect x="536" y="160" width="375.00" height="1" fill="#dae3e9"/>
+<text x="525" y="165" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#485f73" text-anchor="end">24</text>
+<rect x="536" y="112" width="375.00" height="1" fill="#dae3e9"/>
+<text x="525" y="117" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#485f73" text-anchor="end">32</text>
+<text x="536.0" y="330" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#485f73" text-anchor="middle">0</text>
+<text x="629.75" y="330" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#485f73" text-anchor="middle">30</text>
+<text x="723.5" y="330" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#485f73" text-anchor="middle">60</text>
+<text x="817.25" y="330" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#485f73" text-anchor="middle">90</text>
+<text x="911.0" y="330" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#485f73" text-anchor="middle">120</text>
+<path d="M536 304 H551.67 V298 H585.96 V292 H588.82 V286 H591.78 V280 H612.60 V274 H615.45 V268 H618.24 V262 H642.30 V256 H644.95 V250 H648.20 V244 H675.81 V238 H680.49 V232 H683.68 V226 H705.76 V220 H709.33 V214 H712.48 V208 H736.92 V202 H741.44 V196 H746.85 V190 H771.78 V184 H776.93 V178 H781.83 V172 H805.16 V166 H809.29 V160 H813.01 V154 H833.41 V148 H837.34 V142 H841.40 V136 H868.21 V130 H872.71 V124 H874.38 V118 H884.69 V112" fill="none" stroke="#b6532d" stroke-width="3" stroke-linejoin="round"/><circle cx="884.6875" cy="112" r="4" fill="#b6532d"/>
+<path d="M536 304 H549.98 V298 H585.50 V292 H587.87 V286 H590.83 V280 H598.65 V274 H600.57 V268 H604.70 V262 H620.41 V256 H623.55 V250 H623.62 V244 H629.91 V238 H629.96 V232 H634.12 V226 H640.87 V220 H646.62 V214 H653.89 V208 H668.45 V202 H693.30 V196 H696.83 V190 H699.68 V184 H702.95 V178 H705.52 V172 H707.90 V166 H727.30 V160 H730.39 V154 H734.81 V148 H738.66 V142 H738.72 V136 H738.83 V130 H751.12 V124 H751.21 V118 H751.25 V112" fill="none" stroke="#047a70" stroke-width="3" stroke-linejoin="round"/><circle cx="751.246875" cy="112" r="4" fill="#047a70"/>
+<text x="480" y="362" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#485f73" text-anchor="middle">Elapsed time (seconds)   ·   256 output tokens per request   ·   1× H100, 80 GB</text>
+</svg>
